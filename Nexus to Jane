@@ -1,0 +1,41 @@
+#nexus
+begin host;
+tree host = ((Host A,((((Host B,Host C),Host D),(((Host E,Host F),Host G),(Host H,Host
+I))),(((Host J,Host K),(Host L,Host M)),((Host N,Host O),Host P)))),(Host Q,(Host R,Host
+S)));
+endblock;
+begin Parasite;
+tree Parasite = (((Parasite 1,(Parasite 2,Parasite 3)),Parasite 4),((Parasite 5,Parasite
+6),(Parasite 7,Parasite 8)));
+endblock;
+begin distribution;
+Range
+Parasite 1 : Host A,
+Parasite 1 : Host B,
+Parasite 1 : Host C,
+Parasite 1 : Host D,
+Parasite 1 : Host G,
+Parasite 1 : Host H,
+Parasite 1 : Host J,
+Parasite 1 : Host K,
+Parasite 1 : Host L,
+Parasite 1 : Host M,
+Parasite 1 : Host N,
+Parasite 1 : Host P,
+Parasite 1 : Host O,
+Parasite 1 : Host Q,
+Parasite 1 : Host R,
+Parasite 2 : Host H,
+Parasite 3 : Host J,
+Parasite 4 : Host N,
+Parasite 4 : Host R,
+Parasite 4 : Host S,
+Parasite 5 : Host B,
+Parasite 5 : Host E,
+Parasite 5 : Host F,
+Parasite 5 : Host G,
+Parasite 5 : Host I,
+Parasite 6 : Host F,
+Parasite 7 : Host A,
+Parasite 8 : Host J;
+endblock;
